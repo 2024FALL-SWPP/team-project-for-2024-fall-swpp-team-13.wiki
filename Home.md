@@ -1,1 +1,8 @@
 Welcome to the team-project-for-2024-fall-swpp-team-13 wiki!
+
+***
+
+
+
+* [Project Schedule](https://docs.google.com/spreadsheets/d/1Fo-_kPN665Vfnh0ptx2xV7TAHZpKe2RVPXOe0Vzg7Fw/edit?gid=1533464390#gid=1533464390)
+* [최초 프로젝트 제안서](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-13/wiki/%EC%B5%9C%EC%B4%88-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A0%9C%EC%95%88%EC%84%9C)
